@@ -1,0 +1,37 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <Button
+        android:id="@+id/ps2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PS2 Calculator"/>
+
+    <Button
+        android:id="@+id/ps3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PS3 Feedback"/>
+
+    <Button
+        android:id="@+id/ps4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PS4 Payment"/>
+
+    <Button
+        android:id="@+id/ps5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PS5 Registration"/>
+
+    <Button
+        android:id="@+id/ps6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PS6 Doctor Search"/>
+
+</LinearLayout>
